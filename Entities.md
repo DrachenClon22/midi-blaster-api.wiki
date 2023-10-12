@@ -22,7 +22,7 @@ MIDIFile file - file that will be played
 Player/Player[] player - player(s) that music will be playing for
 ```
 ```
-.Stop() - uses to stop player
+.Stop() - uses to stop MIDI player
 ```
 ## MIDIFile
 Decoded and sorted .mdi file in ready-to-use format for API<br>
