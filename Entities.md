@@ -15,6 +15,9 @@ Note: method uses only once in onEnable() method of your plugin<br>
 ```
 .Play(MIDIFile, Player) - uses to play MIDI files to player
 
+MIDIFile - file that will be played
+Player/Player[] - player(s) that music will be playing for
+
 Overloads:
 .Play(MIDIFile, Player[])
 ```
