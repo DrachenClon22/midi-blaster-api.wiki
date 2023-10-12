@@ -1,6 +1,5 @@
-# List of Entities
-## General
-### MIDIPlayer
+# General
+## MIDIPlayer
 MIDIPlayer uses to play music files to player.<br>
 
 ***
@@ -25,7 +24,7 @@ Player/Player[] player - player(s) that music will be playing for
 ```
 .Stop() - uses to stop player
 ```
-### MIDIFile
+## MIDIFile
 Decoded and sorted .mdi file in ready-to-use format for API<br>
 <br>
 Note: this MIDI file should contain notes in sorted position relative to position in MIDI file.<br>
@@ -52,7 +51,7 @@ MIDINote[] GetNotes()
 
 Returns notes from file
 ```
-### RawMIDIFile
+## RawMIDIFile
 Just decoded .mdi file in raw format, not ready to use in API<br>
 
 ***
