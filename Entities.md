@@ -5,7 +5,7 @@ MIDIPlayer uses to play music files to player.<br>
 <br>
 **Static methods:**<br>
 ```
-.init(JavaPlugin) - uses to init player functionality of API.
+.init(JavaPlugin) - uses to init player functionality of API
 
 JavaPlugin - core plugin that uses API
 ```
