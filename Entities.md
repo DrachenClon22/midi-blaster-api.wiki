@@ -68,3 +68,5 @@ MIDINote[] GetRawNotes()
 
 Returns raw MIDI notes
 ```
+## MIDIInstrument
+## MIDIChannel
