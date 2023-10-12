@@ -21,4 +21,4 @@ Overloads:
 ```
 .Stop() - uses to stop player
 ```
-## MIDIFile
+### MIDIFile
