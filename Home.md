@@ -1,4 +1,4 @@
-This wiki shows basic API interaction and examples of usage
+**MIDI Blaster API documentation**
 # TL;DR
 Use code below to play music:<br>
 ```
