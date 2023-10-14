@@ -29,7 +29,12 @@ MIDIDecoder.Decode(String path)
 Method returns ready-to-use MIDIFile that can be next handeled to instance of created MIDIPlayer
 ## Playing music
 One last thing to do is to use player.Play(MIDIFile, Player) method to play music to player or players.<br>
-This method have overloaded versions:
-* `MIDIPlayer.Play(MIDIFile, Player)` - plays file only to one specific player;
-* `MIDIPlayer.Play(MIDIFile, Player[])` - plays file to array of people.
+To play file only to one specific player use:
+```java
+MIDIPlayer.Play(MIDIFile, Player)
+```
+This method has overloaded version for multiple players:
+```java
+MIDIPlayer.Play(MIDIFile, Player[])
+```
 After using .Play(MIDIFile, Player) method, music will play automatically to chosen player(s).
