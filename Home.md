@@ -13,7 +13,7 @@ player.Play(file, target player);
 To start using API, first thing you need to do is to init core class of API, this should be done once and before any API interactions.<br>
 It is recommended using init in onEnable method of your plugin<br>
 ```java
-MIDIPlayer.init(JavaPlugin)
+MIDIPlayer.init(JavaPlugin plugin)
 ```
 Note: all active players stops when onDisable method fires, so no needs to do this manually.
 ## Creating MIDIPlayer instance
