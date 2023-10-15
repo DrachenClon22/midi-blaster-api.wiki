@@ -107,3 +107,22 @@ int GetOctave()
 Returns octave adjustment value for current instrument
 ```
 # MIDIChannel
+Variety on MIDIFile that contains notes only for specific channel (0-16)
+
+***
+
+**Constructor:**
+```
+MIDIChannel(int channel, int size, MIDINote[] notes)
+
+int channel - current channel
+int size - amount of notes in channel
+MIDINote[] notes - notes for current channel
+```
+**Non-static methods:**
+```
+int GetChannel()
+
+Returns current channel
+```
+Other methods same as in MIDIFile
