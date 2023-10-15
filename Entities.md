@@ -21,7 +21,7 @@ MIDIFile file - file that will be played
 Player/Player[] player - player(s) that music will be playing for
 ```
 ```
-.Stop() - uses to stop MIDI player
+void Stop() - uses to stop MIDI player
 ```
 # MIDIFile
 Decoded and sorted .mdi file in ready-to-use format for API<br>
@@ -68,4 +68,42 @@ MIDINote[] GetRawNotes()
 Returns raw MIDI notes
 ```
 # MIDIInstrument
+Converted Minecraft analogue of MIDI instrument. Uses to adjust octaves and notes for current note<br>
+<br>
+Minecraft Note system has only 24 notes within range of F#0 to F#2, so if you try to add more than 2 octaves, the note will not be changed.
+Octave has 12 notes, so adding 1 octave adds 12 notes, adding 2 octaves adds 24 notes and so on.<br>
+<br>
+Octave adjustment example:
+|Start Note|Adjustment|Final Note|
+|----------|----------|----------|
+|0 (F#0)   |1         |12 (F#1)  |
+|13 (G1)   |2         |13 (G1)   |
+
+***
+**Constructor:**
+```
+MIDIInstrument(Instrument instrument, int octave)
+
+Instrument instrument - native Minecraft instrument to play sounds on
+int octave - octave adjustment for current instrument
+```
+**Static methods:**
+```
+MIDIInstrument FromPercussion(int note) - return instrument for percussion, because it depends on note pitch
+
+int note - current raw note that will be played
+
+Returns MIDI percussion instrument
+```
+**Non-static methods:**
+```
+Instrument GetInstrument()
+
+Returns current MIDI instrument
+```
+```
+int GetOctave()
+
+Returns octave adjustment value for current instrument
+```
 # MIDIChannel
