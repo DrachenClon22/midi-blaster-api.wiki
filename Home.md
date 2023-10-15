@@ -5,7 +5,7 @@ Use code below to play music:<br>
 MIDIPlayer.init(_plugin);
 
 MIDIPlayer player = new MIDIPlayer();
-MIDIFile file = MIDIDecoder.Decode("path to midi file here");
+MIDIFile file = MIDIDecoder.Decode("path to .mdi file here");
 player.Play(file, target player);
 ```
 # Getting Started
