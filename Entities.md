@@ -126,3 +126,4 @@ int GetChannel()
 Returns current channel
 ```
 Other methods same as in MIDIFile
+# MIDINote
