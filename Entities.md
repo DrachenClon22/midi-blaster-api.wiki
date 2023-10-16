@@ -127,3 +127,4 @@ Returns current channel
 ```
 Other methods same as in MIDIFile
 # MIDINote
+Essential class for working with MIDI, contains all info about one note.
