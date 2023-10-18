@@ -128,3 +128,88 @@ Returns current channel
 Other methods same as in MIDIFile
 # MIDINote
 Essential class for working with MIDI, contains all info about one note.
+
+***
+
+**Constructor:**
+```
+MIDINote(int note, int octave, long tick, int channel, long position)
+
+int note - note from 1 to 12 (1 octave)
+int octave - octave from 1 to 2 included as Minecraft only can handle 2 octaves
+long tick - note length in ms
+int channel - channel of the note
+long position - position of note in track in ticks
+```
+**Static methods:**
+```
+MIDINote Empty() - to get empty note
+
+Returns empty note of pitch value of -1
+```
+**Non-static methods:**
+```
+MIDINote GetCopy() - to get note copy
+
+Returns new instance of current note but as new
+```
+```
+void SetInstrument(MIDIInstrument instrument) - to set specific instrument for current note
+
+MIDIInstrument instrument - instrument that note should use
+```
+```
+MIDIInstrument GetInstrument() - to get specific instrument for current note
+
+Returns MIDIInstrument that note is supposed to be played on
+```
+```
+void SetNote(Note note) - to set note that should be played
+
+Note note - note that should be played
+```
+```
+Note GetNote() - to get note that should be played
+
+Returns note that should be played
+```
+```
+int GetRawNote() - to get initial note
+
+Returns initial raw note, not converted
+```
+```
+int GetOctave() - to get octave of the note
+
+Returns octave of the note
+```
+```
+long GetMillisecondsTick() - to get note delay
+
+Returns note delay as long
+```
+```
+int GetChannel() - to get note channel
+
+Returns note channel
+```
+```
+long GetTickPosition() - to get note position in track
+
+Returns note position in track as long
+```
+```
+long GetTickPosition() - to get note position in track
+
+Returns note position in track as long
+```
+```
+void SetMillisecondsTick(long ms) - to set note delay in ms
+
+long ms - new note delay in ms
+```
+```
+void AddMillisecondsTick(long ms) - to add delay to note in ms
+
+long ms - additive note delay in ms
+```
