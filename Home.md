@@ -39,7 +39,7 @@ MIDIPlayer.Play(MIDIFile, Player[])
 ```
 After using .Play(MIDIFile, Player) method, music will play automatically to chosen player(s).
 # Debug mode
-It is available to enable or disable debug mode. When debug mode active, when music playing to specific user and if user is
+It is available to enable or disable debug mode. If debug mode is active, when music playing to specific user and if user is
 opped, all current playing notes and delays will be shown to player in chat.<br>
 <br>
 To enable or disable debug mode, use:
