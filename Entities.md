@@ -23,6 +23,11 @@ Player/Player[] player - player(s) that music will be playing for
 ```
 void Stop() - uses to stop MIDI player
 ```
+```
+Player[] GetPlayers() - get array of listening players
+
+Returns array of listening players
+```
 # MIDIFile
 Decoded and sorted .mdi file in ready-to-use format for API<br>
 <br>
